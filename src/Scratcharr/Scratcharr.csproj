@@ -4,7 +4,7 @@
         <TargetFramework>net10.0</TargetFramework>
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
-        <Version>0.4.22</Version>
+        <Version>0.4.23</Version>
         <InvariantGlobalization>false</InvariantGlobalization>
         <!-- The SDK only adds blazor.web.js when it sees .razor files at restore time.
              The Dockerfile restores from the .csproj alone, so say it here. -->
@@ -22,8 +22,8 @@
 
     <ItemGroup>
         <!-- Settings and first-seen times, in /config. -->
-        <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.14" />
-        <PackageReference Include="System.IO.Hashing" Version="10.0.14" />
+        <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
+        <PackageReference Include="System.IO.Hashing" Version="10.0.15" />
     </ItemGroup>
 
 </Project>
